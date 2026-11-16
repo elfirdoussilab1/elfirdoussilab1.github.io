@@ -232,6 +232,7 @@ a { color: var(--blue-700); }
 
 .section { padding: 72px 0; }
 .section--tint { background: var(--blue-50); border-top: 1px solid var(--line); }
+.section--divided { border-top: 1px solid var(--line); }
 
 .section__head {
   display: flex;

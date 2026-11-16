@@ -34,6 +34,9 @@
       <a class="topbar__name" href="#top">{{ author.name }}</a>
       <nav class="topbar__nav" aria-label="Sections">
         <a href="#about">About</a>
+        {%- if page.publications %}
+        <a href="#publications">Publications</a>
+        {%- endif %}
         <a href="#research">Research</a>
         {%- if page.software %}
         <a href="#software">Software</a>
@@ -92,6 +95,19 @@
         </div>
       </div>
     </section>
+
+    {%- if page.publications %}
+    <section class="section section--divided" id="publications" aria-labelledby="publications-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="section__title" id="publications-title">Publications</h2>
+        </div>
+        <div class="prose">
+          {{ page.publications | markdownify }}
+        </div>
+      </div>
+    </section>
+    {%- endif %}
 
     {%- if page.research_interests %}
     <section class="section section--tint" id="research" aria-labelledby="research-title">
